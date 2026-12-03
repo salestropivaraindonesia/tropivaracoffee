@@ -46,11 +46,17 @@ function Detail() {
     [t.spec.process, p.process[lang]],
     [t.spec.flavor, p.flavor?.[lang]],
     [t.spec.grade, p.grade],
-    [t.spec.variety, p.variety],
+    [t.spec.variety, p.variety?.[lang]],
     [t.spec.screen, p.screen],
     [t.spec.moisture, p.moisture],
     [t.spec.defects, p.defects],
+    [t.spec.color, p.color?.[lang]],
+    [t.spec.shape, p.shape?.[lang]],
+    [t.spec.aroma, p.aroma?.[lang]],
+    [t.spec.body, p.body?.[lang]],
     [t.spec.acidity, p.acidity?.[lang]],
+    [t.spec.bitterness, p.bitterness?.[lang]],
+    [t.spec.aftertaste, p.aftertaste?.[lang]],
     [t.spec.volume, p.volume?.[lang]],
   ];
   const related = products.filter((x) => x.originId === o.id && x.slug !== p.slug);

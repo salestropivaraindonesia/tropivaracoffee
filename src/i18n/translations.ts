@@ -8,7 +8,7 @@ const en = {
     email: "Email us", back: "Back to catalog", allProducts: "All products", products: "products",
     volumeNote: "Volumes are estimates and subject to availability. Specifications may vary by lot.",
   },
-  spec: { ref: "Catalogue ref.", origin: "Origin", species: "Species", altitude: "Altitude", process: "Process", flavor: "Cup profile", grade: "Grade", screen: "Screen size", moisture: "Moisture", defects: "Defects", volume: "Estimated volume", variety: "Variety", acidity: "Acidity" },
+  spec: { ref: "Catalogue ref.", origin: "Origin", species: "Species", altitude: "Altitude", process: "Process", flavor: "Cup profile", grade: "Grade", screen: "Screen size", moisture: "Moisture", defects: "Defects", volume: "Estimated volume", variety: "Variety", acidity: "Acidity", color: "Color", shape: "Bean shape", aroma: "Aroma", body: "Body", bitterness: "Bitterness", aftertaste: "Aftertaste" },
   species: { excelsa: "Excelsa", arabica: "Arabica", robusta: "Robusta" },
   home: {
     eyebrow: "Indonesian green coffee · B2B export supply",
@@ -172,7 +172,7 @@ const id: Dict = {
     email: "Kirim email", back: "Kembali ke katalog", allProducts: "Semua produk", products: "produk",
     volumeNote: "Volume bersifat perkiraan dan tergantung ketersediaan. Spesifikasi dapat sedikit berbeda antar-lot.",
   },
-  spec: { ref: "Ref. katalog", origin: "Asal", species: "Spesies", altitude: "Ketinggian", process: "Proses", flavor: "Profil cangkir", grade: "Grade", screen: "Ukuran screen", moisture: "Kadar air", defects: "Defect", volume: "Perkiraan volume", variety: "Varietas", acidity: "Keasaman" },
+  spec: { ref: "Ref. katalog", origin: "Asal", species: "Spesies", altitude: "Ketinggian", process: "Proses", flavor: "Profil cangkir", grade: "Grade", screen: "Ukuran screen", moisture: "Kadar air", defects: "Defect", volume: "Perkiraan volume", variety: "Varietas", acidity: "Keasaman", color: "Warna", shape: "Bentuk biji", aroma: "Aroma", body: "Body", bitterness: "Kepahitan", aftertaste: "Aftertaste" },
   species: { excelsa: "Excelsa", arabica: "Arabika", robusta: "Robusta" },
   home: {
     eyebrow: "Kopi hijau Indonesia · Pasokan ekspor B2B",

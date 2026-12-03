@@ -50,9 +50,15 @@ export interface Product {
   moisture?: string;
   defects?: string;
   volume?: L;
-  variety?: string;
+  variety?: L;
   altitude?: string;
   acidity?: L;
+  color?: L;
+  shape?: L;
+  aroma?: L;
+  body?: L;
+  bitterness?: L;
+  aftertaste?: L;
 }
 
 export const origins: Origin[] = [
@@ -62,7 +68,7 @@ export const origins: Origin[] = [
   { id: "flores", title: "Flores", location: "East Nusa Tenggara", species: "arabica", speciesLabel: "Arabica", altitude: "1,100+ masl" },
   { id: "arjuno", title: "Arjuno", location: "East Java", species: "arabica", speciesLabel: "Arabica", altitude: "Approx. 1,200–1,500 masl" },
   { id: "temanggung", title: "Temanggung", location: "Central Java", species: "robusta", speciesLabel: "Robusta" },
-  { id: "dampit", title: "Dampit", location: "East Java", species: "robusta", speciesLabel: "Robusta" },
+  { id: "dampit", title: "Dampit", location: "Malang · East Java", species: "robusta", speciesLabel: "Robusta", altitude: "Approx. 800–1,100 masl" },
   { id: "pagar-alam", title: "Pagar Alam", location: "South Sumatra", species: "robusta", speciesLabel: "Robusta", altitude: "800–1,100 masl" },
 ];
 
@@ -111,7 +117,7 @@ export const products: Product[] = [
     tags: ["Semi-Washed"],
     process: { en: "Semi-washed process", id: "Proses semi-washed" },
     flavor: { en: "Dark chocolate and nutty character with floral notes", id: "Karakter cokelat hitam dan nutty dengan sentuhan floral" },
-    variety: "Ateng", altitude: "1,400+ masl",
+    variety: { en: "Ateng", id: "Ateng" }, altitude: "1,400+ masl",
   },
   {
     slug: "ijen-fully-washed-grade-1", ref: "TV-07", name: "Grade 1 Fully Washed Arabica", originId: "ijen",
@@ -132,7 +138,7 @@ export const products: Product[] = [
     tags: ["Fully Washed"],
     process: { en: "Fully washed process", id: "Proses fully washed" },
     flavor: { en: "A light cup with mild acidity and floral, woody notes", id: "Cangkir ringan dengan keasaman lembut serta sentuhan floral dan kayu" },
-    variety: "Typica, Lini S", altitude: "1,100+ masl",
+    variety: { en: "Typica, Lini S", id: "Typica, Lini S" }, altitude: "1,100+ masl",
   },
   {
     slug: "arjuno-natural-grade-1", ref: "TV-10", name: "Grade 1 Natural Arabica", originId: "arjuno",
@@ -159,10 +165,19 @@ export const products: Product[] = [
   },
   {
     slug: "dampit-natural-grade-1", ref: "TV-13", name: "Grade 1 Natural Robusta", originId: "dampit",
-    tags: ["Natural"],
-    process: { en: "Natural process", id: "Proses natural" },
+    tags: ["Natural", "Sun-Dried"],
+    process: { en: "Natural (dry) process, sun-dried", id: "Proses natural (kering), dijemur matahari" },
+    flavor: { en: "Rich cocoa and nut character with a spicy, herbal edge", id: "Karakter kakao dan kacang yang kaya dengan sentuhan rempah dan herbal" },
     grade: "Grade 1",
-    acidity: { en: "Low", id: "Rendah" },
+    variety: { en: "Indigenous Dampit lines, including Tugusari", id: "Varietas lokal Dampit, termasuk Tugusari" },
+    moisture: "Approx. 11–12%",
+    color: { en: "Even greyish-green", id: "Hijau keabu-abuan, merata" },
+    shape: { en: "Oval beans with a lightly textured surface", id: "Biji oval dengan permukaan sedikit bertekstur" },
+    aroma: { en: "Cocoa and roasted nuts lifted by herbal and spicy notes", id: "Kakao dan kacang sangrai dengan sentuhan herbal dan rempah" },
+    body: { en: "From medium to full-bodied", id: "Dari medium hingga full-bodied" },
+    acidity: { en: "Soft and low", id: "Lembut dan rendah" },
+    bitterness: { en: "Pronounced and assertive", id: "Tegas dan kuat" },
+    aftertaste: { en: "A long cocoa-and-nut finish with lingering spice", id: "Penutup panjang rasa kakao dan kacang dengan sisa rempah" },
     defects: "≤10%",
   },
   {
