@@ -14,3 +14,4 @@
 - The global stylesheet justifies `p` and `dd` text, which overrides alignment inherited from a parent; when a paragraph or definition value must be centered or right-aligned, put the alignment utility on that `p`/`dd` element itself.
 - Shared decorative coffee engravings use non-interactive CSS masks in section padding through SiteLayout hooks; keep ornaments outside content and use semantic theme tokens so all routes remain consistent.
 - The portable-assets plugin reads the versioned release ZIP as an offline photo mirror, serves pointer paths during development and emits public-path assets during builds; never resolve these URLs against import.meta.url because hosted SSR has no usable module URL.
+- The independent cPanel edition lives in `exports/tropivara-react-vite` and uses only React, Vite and React Router; keep its pages and data synchronized with the main app while leaving the root Lovable TanStack Start application intact.

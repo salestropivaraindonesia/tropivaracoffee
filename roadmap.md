@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Prepare a separate, current pure React + Vite cPanel export folder without changing the Lovable app; build and verify every page.
+
 - [x] Publish the Dampit Robusta (TV-13) specification, reworded from the supplier's sheet, in both languages; refresh the cPanel release packages.
 - [x] Fix image URL generation that caused hosted SSR failures; verify all 22 offline photos, seven pages and regression tests.
 - [ ] Verify the updated published site after the owner publishes this revision (waiting for publication).
